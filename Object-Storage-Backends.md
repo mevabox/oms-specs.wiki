@@ -1,3 +1,11 @@
+
+***
+
+> # UPDATE 
+> The implementation of multiple object backends will done by the CDMI components that will implement filter drivers for all supported backends. This section's focus will be to document the filter driver implementations for each protocol.
+
+***
+
 # Introduction
 The objective of the OMS is to support multiple popular object storage systems and protocols. This section will document the various object backends in existence today and their common as well as distinct features.
 
