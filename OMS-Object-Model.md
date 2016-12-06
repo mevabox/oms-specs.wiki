@@ -1,1 +1,3 @@
-Define the object model abstraction that works for all object storage protocols and backends...
+After investigating many options including a custom design for an object model we have concluded that adopting SNIA's CDMI 1.1.1 specification is the best way to go. It allows us to leverage the work that has already been done in designing the correct abstractions to integrate with existing object storage backends as well as looking beyond the object storage model and exporting as well as managing other cloud storage services.
+
+The complete specification can be found on SNIA's website: http://www.snia.org/sites/default/files/CDMI_Spec_v1.1.1.pdf
